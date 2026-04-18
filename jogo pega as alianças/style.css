@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    background-color: #F3E5F5;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden; /* Impede a barra de rolagem */
+    touch-action: none; /* Melhora o jogo no celular */
+}
+
+#painel {
+    text-align: center;
+    color: #7B1FA2;
+    padding: 20px;
+}
+
+#score {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+#jogo-container {
+    position: relative;
+    width: 100vw;
+    height: 80vh;
+}
+
+#cesto {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 50px;
+    cursor: none;
+    transition: transform 0.1s ease-out;
+}
+
+.alianca {
+    position: absolute;
+    font-size: 30px;
+    user-select: none;
+}
